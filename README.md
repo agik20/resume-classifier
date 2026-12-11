@@ -55,9 +55,6 @@ data/               Dataset + split files
 tests/              17 pytest tests
 ```
 
-## Diagram
-[![Architecture diagram of agik20/resume-classifier](https://gitdiagram.com/agik20/resume-classifier/diagram.png)](https://gitdiagram.com/agik20/resume-classifier?utm_source=readme&utm_medium=picture)
-
 ## Installation
 
 Inference only (11 pinned packages):
